@@ -1,10 +1,20 @@
-/* Overlay precisely positioned in the original image's coordinate system. */
-a.bonno-project-link{position:relative;display:block;overflow:hidden;isolation:isolate;}
+/* A non-destructive local restoration over the old stamp and the approved transparent signature. */
+a.bonno-project-link{position:relative;display:block;overflow:hidden;isolation:isolate}
 .hero-slide a.bonno-project-link{display:flex;align-items:center;justify-content:center}
 a.bonno-project-link>img{object-fit:contain;object-position:50% 50%}
+a.bonno-project-link.bonno-mark-ready::before,
+a.bonno-project-link.bonno-mark-ready::after{content:"";position:absolute;pointer-events:none}
+a.bonno-project-link.bonno-mark-ready::before{
+ z-index:1;left:var(--bonno-repair-left);top:var(--bonno-repair-top);
+ width:var(--bonno-repair-size);height:var(--bonno-repair-size);
+ background-color:var(--bonno-repair-color,transparent);
+ background-image:var(--bonno-repair-image,none);
+ background-repeat:no-repeat;background-size:100% 100%;background-position:center;
+ border-radius:var(--bonno-repair-radius,0);
+}
 a.bonno-project-link.bonno-mark-ready::after{
- content:"";position:absolute;z-index:1;pointer-events:none;
- left:var(--bonno-mark-left);top:var(--bonno-mark-top);
- width:var(--bonno-mark-size);height:var(--bonno-mark-size);
- background:#C9A24A url("bonno-marca-imagens-2026.svg") center/100% 100% no-repeat;
+ z-index:2;left:var(--bonno-logo-left);top:var(--bonno-logo-top);
+ width:var(--bonno-logo-width);height:var(--bonno-logo-height);
+ background-image:var(--bonno-logo-image);background-repeat:no-repeat;
+ background-position:center;background-size:100% 100%;
 }
