@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="700" height="700" viewBox="190 190 700 700">
+<path transform="matrix(1,0,0,-1,0,1080)" d="M0 0H1080V1080H0Z" fill="#393939" fill-rule="evenodd"/>
+<path transform="matrix(3.222222,0,0,3.222222,250,279)" d="M0 0H105V8H0Z" fill="#c9a24a" fill-rule="evenodd"/>
+<path transform="matrix(3.222222,0,0,3.222222,250,279)" d="M0 0H8V88H0Z" fill="#c9a24a" fill-rule="evenodd"/>
+<path transform="matrix(3.222222,0,0,3.222222,250,279)" d="M74 154H180V162H74Z" fill="#c9a24a" fill-rule="evenodd"/>
+<path transform="matrix(3.222222,0,0,3.222222,250,279)" d="M172 76H180V162H172Z" fill="#c9a24a" fill-rule="evenodd"/>
+<path transform="matrix(2.7066665,0,0,2.7066665,369.22224,404.66667)" d="M0 0H89C113 0 128 11 128 26 128 37 121 45 114 48 128 52 134 62 134 74 134 91 120 101 95 101H0ZM20 14H88C102 14 110 19 110 27 110 36 102 41 87 41H20ZM20 56H94C109 56 114 62 114 71 114 81 105 87 91 87H20Z" fill="#c9a24a" fill-rule="evenodd"/>
+</svg>
